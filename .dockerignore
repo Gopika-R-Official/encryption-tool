@@ -1,0 +1,10 @@
+.keyfile
+*.enc
+*.log
+*.tmp
+venv/
+__pycache__/
+test.py
+pipeline.py
+secret.txt
+pipeline_output.txt

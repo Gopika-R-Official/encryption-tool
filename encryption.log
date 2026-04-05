@@ -1,0 +1,4 @@
+2026-04-05 17:58:16 - INFO - Using password from environment variable.
+2026-04-05 17:58:16 - INFO - Encrypted: secret.txt -> secret.enc
+2026-04-05 17:58:16 - INFO - Using password from environment variable.
+2026-04-05 17:58:16 - INFO - Decrypted: secret.enc -> pipeline_output.txt

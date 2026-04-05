@@ -1,0 +1,6 @@
+{
+    "default_output_extension": ".enc",
+    "iterations": 200000,
+    "log_file": "encryption.log",
+    "auto_delete_plaintext": false
+}
